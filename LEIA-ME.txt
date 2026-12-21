@@ -1,0 +1,12 @@
+CLIENTES & VENDAS - JoelScript JS
+Site estático (HTML, CSS e JavaScript). Não precisa de servidor nem de base de dados.
+
+1. Abra config.js e preencha: PRODUCT_PRICE, PAYMENT_TUTORIAL_VIDEO_URL, REFUND_PERIOD,
+   REFUND_POLICY e PAYMENT_STEPS. O link da Kintu e o VSL já estão configurados.
+   (Garantia e vídeos vazios ficam ocultos; o preço vazio remete para o checkout.)
+2. Textos de privacidade e termos: ainda por redigir (links do rodapé em index.html/main.js).
+3. Carregue a pasta inteira (index.html, styles.css, config.js, main.js e assets/)
+   para Netlify, Vercel, Cloudflare Pages, GitHub Pages ou o seu alojamento (cPanel).
+4. A página de pagamento abre em /#como-pagar (mesmo ficheiro index.html).
+5. O vídeo é assets/vsl.mp4. Para trocar, substitua o ficheiro ou aponte VSL_VIDEO_URL
+   para um link do YouTube/Vimeo.
