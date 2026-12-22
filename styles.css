@@ -50,7 +50,8 @@ section{padding:80px 0}
 .chap li{display:grid;grid-template-columns:48px 1fr;gap:2px 10px;padding:18px 0;border-top:1px solid var(--line)}
 .chap .n{font:600 1.3rem Newsreader,serif;color:var(--accent);grid-row:span 2}
 .chap b{font-weight:600}.chap span{color:var(--mute);font-size:.95rem}
-.mocks{display:grid;gap:22px;margin-top:36px}
+.mocks{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:36px}
+.mocks>*{min-width:0}
 .mock{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;box-shadow:0 10px 30px rgba(11,21,48,.08)}
 .mock figcaption{margin-top:14px;font-size:.88rem;color:var(--mute)}
 .mock figcaption b{color:var(--ink);font-weight:600;margin-right:6px}
@@ -101,7 +102,7 @@ body.pay #pay{display:block}
 .cycle{grid-template-columns:repeat(5,1fr);gap:20px}
 .cycle li{display:block;border-top:2px solid var(--accent);padding-top:14px}
 .cycle .n{display:block;font-size:1.1rem;margin-bottom:4px}
-.mocks{grid-template-columns:1fr 1fr}
+.mocks{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .cols3{grid-template-columns:repeat(3,1fr)}
 .offer{grid-template-columns:260px 1fr}
 .sticky{display:none}footer{padding-bottom:48px}
