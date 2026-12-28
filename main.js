@@ -2,9 +2,30 @@
   var C=CONFIG,$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
   function toast(m){var t=document.getElementById("toast");t.textContent=m;t.style.display="block";clearTimeout(toast.h);toast.h=setTimeout(function(){t.style.display="none"},3500)}
   document.getElementById("yr").textContent=new Date().getFullYear();
-  $(".buy").forEach(function(b){
-    if(C.KINTU_CHECKOUT_URL){b.href=C.KINTU_CHECKOUT_URL;b.rel="noopener"}
-    else b.addEventListener("click",function(e){e.preventDefault();toast("Link de checkout ainda não configurado.")});
+  $(".buy").forEach(function(b) {
+
+    if (C.KINTU_CHECKOUT_URL) {
+
+      b.href = C.KINTU_CHECKOUT_URL;
+      b.rel = "noopener";
+
+      b.addEventListener("click", function() {
+
+        if (typeof window.fbq === "function") {
+          window.fbq("track", "InitiateCheckout");
+        }
+
+      });
+
+    } else {
+
+      b.addEventListener("click", function(e) {
+        e.preventDefault();
+        toast("Link de checkout ainda não configurado.");
+      });
+
+    }
+
   });
   function embed(u,pos){
     var m=u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/);
